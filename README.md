@@ -8,7 +8,7 @@ cd BYD
 cmake -B build && cmake --build build -j$(nproc)
 
 2. Conectar à rede BYD:
-./build/bin/bitcoind -daemon -addnode=serveo.net:8333
+./build/bin/bitcoind -daemon -addnode=serveo.net:PORTA_GERADA
 
 3. Criar carteira e minerar blocos:
 ./build/bin/bitcoin-cli createwallet "minerador"
