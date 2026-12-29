@@ -1,15 +1,5 @@
 # BYD-core
 
-## Como conectar e minerar a BYD
-
-1. Baixar e compilar:
-git clone https://github.com/tailanesilvawm-coder/BYD.git
-cd BYD
-cmake -B build && cmake --build build -j$(nproc)
-
-2. Conectar à rede BYD:
-./build/bin/bitcoind -daemon -addnode=serveo.net:PORTA_GERADA
-
-3. Criar carteira e minerar blocos:
-./build/bin/bitcoin-cli createwallet "minerador"
-./build/bin/bitcoin-cli -rpcwallet=minerador -generate 1
+1. Baixar:
+git clone https://github.com. Conectar:
+./build/bin/bitcoind -daemon -addnode=serveo.net:43210
