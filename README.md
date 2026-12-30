@@ -13,3 +13,6 @@ cmake -B build && cmake --build build -j$(nproc)
 3. Criar carteira e minerar blocos:
 ./build/bin/bitcoin-cli createwallet "minerador"
 ./build/bin/bitcoin-cli -rpcwallet=minerador -generate 1
+
+## Documentação Oficial
+Leia o [White Paper Completo da BYD](WHITE_PAPER.md) com todas as regras e especificações da rede.
