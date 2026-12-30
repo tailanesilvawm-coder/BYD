@@ -2,7 +2,7 @@
 
 **Version:** 1.0  
 **Date:** December 2026  
-**Official Repository:** https://https://github.comtailanesilvawm-coder/BYD  
+**Official Repository:** https://github.com/tailanesilvawm-coder/BYD/BYD  
 
 ---
 
@@ -27,7 +27,7 @@ Every transaction on the BYD network is cryptographically signed and recorded on
 
 ## 5. How to Join and Mine
 1. **Download and compile the official node:**
-   `git clone https://https://github.comtailanesilvawm-coder/BYD.git`
+   `git clone https://github.com/tailanesilvawm-coder/BYD/BYD.git`
 2. **Connect to the network seed node:**
    `./build/bin/bitcoind -daemon -addnode=substrate-legally.tun.ply.gg:25565`
 3. **Create a wallet and mine blocks:**
