@@ -12,7 +12,8 @@ cmake -B build && cmake --build build -j$(nproc)
 
 3. Criar carteira e minerar blocos:
 ./build/bin/bitcoin-cli createwallet "minerador"
-./build/bin/bitcoin-cli -rpcwallet=minerador -generate 1
+ADDR=$(./build/bin/bitcoin-cli -rpcwallet="minerador" getnewaddress)
+while true; do ./build/bin/bitcoin-cli -rpcwallet="minerador" generatetoaddress 1 $ADDR 500000000; done
 
 ## Download Rápido (Sem Compilar)
 Baixe os executáveis prontos para Android (Termux ARM64) na aba [Releases v1.0.0](https://github.com/tailanesilvawm-coder/BYD/releases/tag/v1.0.0).
