@@ -2,7 +2,7 @@
 
 **Versão:** 1.0  
 **Data:** Dezembro de 2026  
-**Repositório Oficial:** https://https://github.comtailanesilvawm-coder/BYD  
+**Repositório Oficial:** https://github.com/tailanesilvawm-coder/BYD  
 
 ---
 
@@ -27,7 +27,7 @@ Cada transação na rede BYD é assinada criptograficamente e registrada em um l
 
 ## 5. Como Participar e Minerar
 1. **Baixar e compilar o nó oficial:**
-   `git clone https://https://github.comtailanesilvawm-coder/BYD.git`
+   `git clone https://github.com/tailanesilvawm-coder/BYD.git`
 2. **Conectar-se ao nó semente da rede:**
    `./build/bin/bitcoind -daemon -addnode=substrate-legally.tun.ply.gg:25565`
 3. **Gerar carteira e minerar blocos:**
