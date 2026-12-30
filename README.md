@@ -15,7 +15,7 @@ cmake -B build && cmake --build build -j$(nproc)
 ./build/bin/bitcoin-cli -rpcwallet=minerador -generate 1
 
 ## Download Rápido (Sem Compilar)
-Baixe os executáveis prontos para Android (Termux ARM64) na aba [Releases v1.0.0](https://github.com/tailanesilvawm-coder/BYD/BYD/releases/tag/v1.0.0).
+Baixe os executáveis prontos para Android (Termux ARM64) na aba [Releases v1.0.0](https://github.com/tailanesilvawm-coder/BYD/releases/tag/v1.0.0).
 
 ## Documentação Oficial / Official Documentation
 * Leia o [White Paper Completo da BYD (Português)](WHITE_PAPER.md)
