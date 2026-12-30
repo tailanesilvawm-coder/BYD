@@ -16,3 +16,6 @@ cmake -B build && cmake --build build -j$(nproc)
 
 ## Documentação Oficial
 Leia o [White Paper Completo da BYD](WHITE_PAPER.md) com todas as regras e especificações da rede.
+
+## Download Rápido (Sem Compilar)
+Baixe os arquivos prontos para Android (Termux ARM64) na aba [Releases v1.0.0](https://github.com/tailanesilvawm-coder/BYD/releases/tag/v1.0.0).
