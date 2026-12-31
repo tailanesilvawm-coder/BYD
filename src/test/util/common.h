@@ -1,4 +1,4 @@
-// Copyright (c) The Bitcoin Core developers
+// Copyright (c) The BYD Core developers
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or https://www.opensource.org/licenses/mit-license.php.
 
@@ -6,7 +6,7 @@
 #define BITCOIN_TEST_UTIL_COMMON_H
 
 // This file defines concepts and operator<< overloads such that
-// Bitcoin Core types are printable by BOOST_CHECK_*. Include this from
+// BYD Core types are printable by BOOST_CHECK_*. Include this from
 // *_tests.cpp to get value output on failure; browse this file for
 // the list of supported types.
 

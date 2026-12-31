@@ -1,4 +1,4 @@
-// Copyright (c) The Bitcoin Core developers
+// Copyright (c) The BYD Core developers
 // Distributed under the MIT software license. See the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
@@ -83,7 +83,7 @@ private:
 /**
  * Estimate the fee rate required for a transaction to be included in the next block.
  *
- * Uses Bitcoin Core's block-building algorithm to generate a block template from the mempool,
+ * Uses BYD Core's block-building algorithm to generate a block template from the mempool,
  * then calculates percentile fee rates from the selected chunks: the 75th percentile is returned
  * as the economical estimate and the 50th percentile as the conservative estimate.
  */

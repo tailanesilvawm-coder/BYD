@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present The Bitcoin Core developers
+// Copyright (c) 2015-present The BYD Core developers
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
@@ -138,7 +138,7 @@ static std::optional<std::string> CheckWhitelist(const std::string& user, const 
 static std::string NotExecutedMessage(const UniValue& batch, const std::vector<std::string>& denied)
 {
     // Name the denied methods in the errors for the held-back requests too,
-    // because clients like bitcoin-cli -getinfo show only the first error in
+    // because clients like byd-cli -getinfo show only the first error in
     // a batch. Name only a few short ones: the message is repeated in every
     // held-back request's error, so listing every denied method, or a long
     // method name, would let one batch ask for a reply that grows with the

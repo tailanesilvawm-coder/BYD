@@ -8,12 +8,12 @@ cd BYD
 cmake -B build && cmake --build build -j$(nproc)
 
 2. Conectar à rede BYD:
-./build/bin/bitcoind -daemon -addnode=substrate-legally.tun.ply.gg:25565
+./build/bin/bydd -daemon -addnode=substrate-legally.tun.ply.gg:25565
 
 3. Criar carteira e minerar blocos:
-./build/bin/bitcoin-cli createwallet "minerador"
-ADDR=$(./build/bin/bitcoin-cli -rpcwallet="minerador" getnewaddress)
-while true; do ./build/bin/bitcoin-cli -rpcwallet="minerador" generatetoaddress 1 $ADDR 500000000; done
+./build/bin/byd-cli createwallet "minerador"
+ADDR=$(./build/bin/byd-cli -rpcwallet="minerador" getnewaddress)
+while true; do ./build/bin/byd-cli -rpcwallet="minerador" generatetoaddress 1 $ADDR 500000000; done
 
 ## Download Rápido (Sem Compilar)
 Baixe os executáveis prontos para Android (Termux ARM64) na aba [Releases v1.0.0](https://github.com/tailanesilvawm-coder/BYD/releases/tag/v1.0.0).

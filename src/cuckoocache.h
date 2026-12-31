@@ -1,5 +1,5 @@
 // Copyright (c) 2016 Jeremy Rubin
-// Copyright (c) The Bitcoin Core developers
+// Copyright (c) The BYD Core developers
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or https://opensource.org/license/mit.
 

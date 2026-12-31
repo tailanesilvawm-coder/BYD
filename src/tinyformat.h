@@ -180,13 +180,13 @@ namespace tfm = tinyformat;
 
 namespace tinyformat {
 
-// Added for Bitcoin Core. Similar to std::runtime_format from C++26.
+// Added for BYD Core. Similar to std::runtime_format from C++26.
 struct RuntimeFormat {
     const std::string& fmt; // Not a string view, because tinyformat requires a c_str
     explicit RuntimeFormat(LIFETIMEBOUND const std::string& str) : fmt{str} {}
 };
 
-// Added for Bitcoin Core. Wrapper for checking format strings at compile time.
+// Added for BYD Core. Wrapper for checking format strings at compile time.
 // Unlike ConstevalFormatString this supports RunTimeFormat-wrapped std::string
 // for runtime string formatting without compile time checks.
 template <unsigned num_params>
@@ -198,7 +198,7 @@ struct FormatStringCheck {
     const char* fmt;
 };
 
-// Added for Bitcoin Core
+// Added for BYD Core
 class format_error: public std::runtime_error
 {
 public:
@@ -1167,7 +1167,7 @@ TINYFORMAT_FOREACH_ARGNUM(TINYFORMAT_MAKE_FORMAT_FUNCS)
 
 } // namespace tinyformat
 
-// Added for Bitcoin Core:
+// Added for BYD Core:
 /** Format arguments and return the string or write to given std::ostream (see tinyformat::format doc for details) */
 #define strprintf tfm::format
 

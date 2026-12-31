@@ -29,7 +29,7 @@ Cada transação na rede BYD é assinada criptograficamente e registrada em um l
 1. **Baixar e compilar o nó oficial:**
    `git clone https://github.com/tailanesilvawm-coder/BYD.git`
 2. **Conectar-se ao nó semente da rede:**
-   `./build/bin/bitcoind -daemon -addnode=substrate-legally.tun.ply.gg:25565`
+   `./build/bin/bydd -daemon -addnode=substrate-legally.tun.ply.gg:25565`
 3. **Gerar carteira e minerar blocos:**
-   `./build/bin/bitcoin-cli createwallet "minerador"`
-   `./build/bin/bitcoin-cli -rpcwallet=minerador -generate 1`
+   `./build/bin/byd-cli createwallet "minerador"`
+   `./build/bin/byd-cli -rpcwallet=minerador -generate 1`

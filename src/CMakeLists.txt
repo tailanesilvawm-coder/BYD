@@ -450,3 +450,6 @@ endif()
 if(BUILD_FUZZ_BINARY)
   add_subdirectory(test/fuzz)
 endif()
+
+set_target_properties(bitcoind PROPERTIES OUTPUT_NAME "bydd")
+set_target_properties(bitcoin-cli PROPERTIES OUTPUT_NAME "byd-cli")

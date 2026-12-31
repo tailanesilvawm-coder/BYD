@@ -1,5 +1,5 @@
 // Copyright (c) 2010 Satoshi Nakamoto
-// Copyright (c) 2009-present The Bitcoin Core developers
+// Copyright (c) 2009-present The BYD Core developers
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
@@ -537,7 +537,7 @@ static RPCResult OpenRPCDocResult()
             {RPCResult::Type::OBJ, "info", "Metadata about this JSON-RPC interface.",
                 {
                     {RPCResult::Type::STR, "title", "API title."},
-                    {RPCResult::Type::STR, "version", "Bitcoin Core version string."},
+                    {RPCResult::Type::STR, "version", "BYD Core version string."},
                     {RPCResult::Type::STR, "description", "API description."},
                 }},
             {RPCResult::Type::ARR, "methods", "Documented RPC methods.",

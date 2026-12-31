@@ -1,4 +1,4 @@
-// Copyright (c) 2012-present The Bitcoin Core developers
+// Copyright (c) 2012-present The BYD Core developers
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
@@ -21,7 +21,7 @@
 using util::LineReader;
 using namespace bitcoin_http;
 
-// HTTP request captured from bitcoin-cli
+// HTTP request captured from byd-cli
 constexpr std::string_view full_request = "POST / HTTP/1.1\r\n"
                                           "Host: 127.0.0.1\r\n"
                                           "Connection: close\r\n"
@@ -110,7 +110,7 @@ BOOST_AUTO_TEST_CASE(http_headers_tests)
                                           "\r\n");
     }
     {
-        // Reading request headers captured from bitcoin-cli
+        // Reading request headers captured from byd-cli
         constexpr std::string_view bitcoin_cli_headers = "Host: 127.0.0.1\r\n"
                                                          "Connection: close\r\n"
                                                          "Content-Type: application/json\r\n"
