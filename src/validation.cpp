@@ -1828,9 +1828,13 @@ PackageMempoolAcceptResult ProcessNewPackage(Chainstate& active_chainstate, CTxM
 
 CAmount GetBlockSubsidy(int nHeight, const Consensus::Params& consensusParams)
 {
-    if (nHeight >= 500000)
+    int halvings = nHeight / consensusParams.nSubsidyHalvingInterval;
+    if (halvings >= 64)
         return 0;
-    return 120 * COIN;
+
+    CAmount nSubsidy = 120 * COIN;
+    nSubsidy >>= halvings;
+    return nSubsidy;
 }
 
 CoinsViews::CoinsViews(DBParams db_params, CoinsViewOptions options)
