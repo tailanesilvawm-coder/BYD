@@ -16,7 +16,7 @@ ADDR=$(./build/bin/byd-cli -rpcwallet="minerador" getnewaddress)
 while true; do ./build/bin/byd-cli -rpcwallet="minerador" generatetoaddress 1 $ADDR 500000000; done
 
 ## Download Rápido (Sem Compilar)
-Baixe os executáveis prontos para Android (Termux ARM64) na aba [Releases v1.0.1](https://github.com/tailanesilvawm-coder/BYD/releases/tag/v1.0.1).
+Baixe os executáveis prontos para Android (Termux ARM64) na aba [Releases v1.0.2](https://github.com/tailanesilvawm-coder/BYD/releases/tag/v1.0.2).
 
 ## Documentação Oficial / Official Documentation
 * Leia o [White Paper Completo da BYD (Português)](WHITE_PAPER.md)
